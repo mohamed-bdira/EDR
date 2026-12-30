@@ -11,6 +11,7 @@ Do not write the guide for the next milestone until the owner says this one is d
 ## Working rules
 
 - The owner does every step. Write only in `docs/` and `CLAUDE.md`. Never create or edit other project files, install things for the project, or commit unless the owner asks.
+- Exception agreed by the owner: commit and push `docs/` and `CLAUDE.md` only. Author and committer are the owner's GitHub noreply identity (see `git log`), with no `Co-Authored-By` or session lines, so the owner is the only contributor.
 - At the start of each milestone, write one complete guide in `docs/guide/`: every command, every file with its exact path and full code, and the expected output. No gaps.
 - Explain every step: what it does, why this way, what would break without it. End each step with one question that checks understanding.
 - Try code in a temporary folder first. State plainly what was not run, and give the exact command to run in the VM.
