@@ -209,7 +209,11 @@ curl -fLO https://go.dev/dl/go1.27.5.linux-amd64.tar.gz
 sha256sum go1.27.5.linux-amd64.tar.gz
 ```
 
-Compare the hash with the one shown for this file on <https://go.dev/dl/>. They must be identical. If not, delete the file and download it again.
+You should see this hash, which is the one published on <https://go.dev/dl/>. If it differs, delete the file and download it again:
+
+```text
+174b28eaedab04ef98bf14ee72d24122d14f66fcde618c76028b61d9f88fff91
+```
 
 **[VM]**
 
