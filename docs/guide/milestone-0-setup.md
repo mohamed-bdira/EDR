@@ -267,8 +267,8 @@ You should see `go version go1.27.5 linux/amd64` and `Ubuntu clang version 18` w
 
    ```bash
    cd ~
-   git clone git@github.com:mohamed-bdira/ERD.git
-   cd ERD
+   git clone git@github.com:mohamed-bdira/EDR.git
+   cd EDR
    git switch --no-track -c main origin/mo/friendly-tesla-hvu5fn
    git push -u origin main
    ls
@@ -285,7 +285,7 @@ git fetch origin
 git merge --no-edit origin/mo/friendly-tesla-hvu5fn
 ```
 
-7. In VS Code, choose **File > Open Folder** and open `/home/YOURUSER/ERD`.
+7. In VS Code, choose **File > Open Folder** and open `/home/YOURUSER/EDR`.
 
 **Question 6.** What is the difference between `git fetch` and `git merge`?
 
@@ -293,11 +293,11 @@ git merge --no-edit origin/mo/friendly-tesla-hvu5fn
 
 ## Step 7. Start the Go project
 
-All commands from here run in `~/ERD`.
+All commands from here run in `~/EDR`.
 
 ### 7a. Create `.gitignore`
 
-In VS Code, create a file named `.gitignore` in the `ERD` folder:
+In VS Code, create a file named `.gitignore` in the `EDR` folder:
 
 ```gitignore
 # Compiled agent
@@ -321,7 +321,7 @@ In VS Code, create a file named `.gitignore` in the `ERD` folder:
 **[VM]**
 
 ```bash
-go mod init github.com/mohamed-bdira/ERD
+go mod init github.com/mohamed-bdira/EDR
 go get github.com/cilium/ebpf@v0.22.0
 go get -tool github.com/cilium/ebpf/cmd/bpf2go@v0.22.0
 cat go.mod
@@ -330,7 +330,7 @@ cat go.mod
 You should see, at the end:
 
 ```text
-module github.com/mohamed-bdira/ERD
+module github.com/mohamed-bdira/EDR
 
 go 1.27.5
 
@@ -657,11 +657,11 @@ func TestDecodeEventTooShort(t *testing.T) {
 go test -v ./...
 ```
 
-You should see two `--- PASS` lines, then `ok  	github.com/mohamed-bdira/ERD/cmd/edr`.
+You should see two `--- PASS` lines, then `ok  	github.com/mohamed-bdira/EDR/cmd/edr`.
 
 ### 10b. Create `Makefile`
 
-Create a file named `Makefile`, with no extension, in the `ERD` folder. **The indented lines must start with a Tab, not spaces.**
+Create a file named `Makefile`, with no extension, in the `EDR` folder. **The indented lines must start with a Tab, not spaces.**
 
 ```makefile
 .PHONY: all generate build test check run
@@ -732,7 +732,7 @@ This is the step that I could not run on your kernel.
 1. **[VM, terminal 1]**
 
    ```bash
-   cd ~/ERD
+   cd ~/EDR
    make run
    ```
 
